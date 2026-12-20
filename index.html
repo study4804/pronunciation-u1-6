@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRONUNCIATION UNIT 1 - UNIT 6</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --font-body: 'Quicksand', ui-rounded, 'Hiragino Maru Gothic ProN', system-ui, -apple-system, sans-serif;
+      --font-heading: 'Fredoka', 'Quicksand', ui-rounded, system-ui, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: #1e3a5f;
+      min-height: 100vh;
+      margin: 0;
+      overflow-x: hidden;
+      background-color: #ffffff;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='144' height='320' viewBox='0 0 144 320'%3E%3Crect width='144' height='320' fill='%23ffffff'/%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M18 0 C15 80 21 160 17 240 C16 280 18 300 18 320' stroke='%23d8ebff' stroke-width='15' stroke-opacity='0.65'/%3E%3Cpath d='M18 0 C20 90 15 170 19 250 C20 285 18 305 18 320' stroke='%23cde5ff' stroke-width='9' stroke-opacity='0.55'/%3E%3Cpath d='M17 0 C16 110 19 200 17 320' stroke='%23e1f0ff' stroke-width='17' stroke-opacity='0.4'/%3E%3Cpath d='M54 0 C57 75 51 155 55 235 C56 275 54 300 54 320' stroke='%23c3e0ff' stroke-width='13' stroke-opacity='0.5'/%3E%3Cpath d='M54 0 C52 85 56 175 53 255 C52 290 54 305 54 320' stroke='%23d8ebff' stroke-width='16' stroke-opacity='0.48'/%3E%3Cpath d='M55 0 C56 120 53 210 55 320' stroke='%23e1f0ff' stroke-width='10' stroke-opacity='0.55'/%3E%3Cpath d='M90 0 C87 85 93 165 89 245 C88 282 90 302 90 320' stroke='%23cde5ff' stroke-width='14' stroke-opacity='0.58'/%3E%3Cpath d='M90 0 C92 70 88 150 91 230 C92 275 90 300 90 320' stroke='%23e1f0ff' stroke-width='17' stroke-opacity='0.42'/%3E%3Cpath d='M89 0 C88 100 91 210 89 320' stroke='%23c3e0ff' stroke-width='8' stroke-opacity='0.45'/%3E%3Cpath d='M126 0 C129 90 123 170 127 250 C128 285 126 305 126 320' stroke='%23d8ebff' stroke-width='15' stroke-opacity='0.6'/%3E%3Cpath d='M126 0 C124 80 128 160 125 240 C124 280 126 300 126 320' stroke='%23c3e0ff' stroke-width='10' stroke-opacity='0.48'/%3E%3Cpath d='M127 0 C128 115 125 205 127 320' stroke='%23e1f0ff' stroke-width='16' stroke-opacity='0.38'/%3E%3C/g%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-attachment: fixed;
+      background-size: 144px 320px;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: var(--font-heading);
+    }
+
+    .stationery-card {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 2px solid #d6e9ff;
+      border-radius: 24px;
+      box-shadow: 0 12px 30px -10px rgba(79, 163, 247, 0.2), 0 4px 10px -4px rgba(30, 58, 95, 0.05);
+    }
+
+    .target-word u {
+      text-decoration: underline;
+      text-decoration-thickness: 2.5px;
+      text-underline-offset: 4px;
+      color: #1d4ed8;
+      font-weight: 700;
+    }
+
+    .is-correct .target-word u {
+      color: #15803d;
+    }
+
+    .is-wrong .target-word u {
+      color: #be123c;
+    }
+
+    .cute-btn {
+      transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .cute-btn:hover:not(:disabled) {
+      transform: translateY(-2px);
+    }
+
+    .cute-btn:active:not(:disabled) {
+      transform: translateY(0) scale(0.98);
+    }
+
+    @keyframes shakeSoft {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px); }
+      40% { transform: translateX(6px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+
+    .anim-shake {
+      animation: shakeSoft 0.36s ease-in-out;
+    }
+
+    @keyframes bouncePop {
+      0% { transform: scale(1); }
+      45% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+
+    .anim-pop {
+      animation: bouncePop 0.34s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    @keyframes fadeSlideUp {
+      0% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .anim-fade-up {
+      animation: fadeSlideUp 0.26s ease-out forwards;
+    }
+
+    .switch-track {
+      width: 44px;
+      height: 24px;
+      border-radius: 9999px;
+      background: #cbd5e1;
+      position: relative;
+      transition: background-color 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .switch-thumb {
+      width: 18px;
+      height: 18px;
+      border-radius: 9999px;
+      background: #ffffff;
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      box-shadow: 0 2px 4px rgba(30, 58, 95, 0.2);
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    input:checked + .switch-track {
+      background: #4fa3f7;
+    }
+
+    input:checked + .switch-track .switch-thumb {
+      transform: translateX(20px);
+    }
+
+    .gauge-ring {
+      transition: stroke-dashoffset 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 60;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-200 selection:text-sky-900">
+  <canvas id="confetti-canvas"></canvas>
+
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-[#1e3a5f] text-white text-sm font-semibold shadow-lg opacity-0 pointer-events-none transition-all duration-300 translate-y-3 whitespace-nowrap max-w-[92vw] truncate"></div>
+
+  <div class="max-w-4xl mx-auto px-3.5 sm:px-6 py-5 sm:py-8">
+    <header class="stationery-card px-4 py-5 sm:px-7 sm:py-6 mb-5 text-center relative">
+      <button id="btn-mute" type="button" onclick="toggleMute()" class="cute-btn absolute top-4 right-4 w-9 h-9 sm:w-auto sm:h-auto sm:px-3 sm:py-1.5 rounded-full bg-sky-50 hover:bg-sky-100 border border-sky-200 text-[#1e3a5f] text-xs font-bold inline-flex items-center justify-center gap-1" title="Bật / Tắt âm thanh hiệu ứng" aria-label="Bật hoặc tắt âm thanh hiệu ứng">
+        <span id="mute-icon">🔊</span>
+        <span id="mute-text" class="hidden sm:inline">Âm thanh</span>
+      </button>
+
+      <div class="inline-flex items-center justify-center gap-2.5 flex-wrap pt-1 sm:pt-0">
+        <span class="w-11 h-11 rounded-2xl bg-gradient-to-br from-sky-300 via-blue-400 to-sky-500 text-white text-2xl inline-flex items-center justify-center shadow-md shadow-sky-200">☁️</span>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-[#1e3a5f]">
+          PRONUNCIATION UNIT 1 - UNIT 6
+        </h1>
+      </div>
+
+      <nav class="mt-5 flex items-center justify-center" aria-label="Chọn chế độ">
+        <div class="inline-flex items-center gap-2 bg-sky-50/90 p-1.5 rounded-full border-2 border-[#d6e9ff]">
+          <button id="tab-quiz" type="button" onclick="switchTab('quiz')" class="cute-btn px-5 sm:px-7 py-2.5 rounded-full text-sm sm:text-base font-bold">
+            🎯 Quiz Phát Âm
+          </button>
+          <button id="tab-tips" type="button" onclick="switchTab('tips')" class="cute-btn px-6 sm:px-8 py-2.5 rounded-full text-sm sm:text-base font-bold">
+            💡 TIPS
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="panel-quiz" class="space-y-4">
+        <div class="stationery-card p-4 sm:p-5 space-y-3.5">
+          <div id="filter-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5"></div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-sky-100">
+            <div class="flex items-center gap-2 flex-wrap">
+              <div class="inline-flex items-center bg-sky-50 p-1 rounded-full border border-sky-200 text-xs font-bold" id="length-pills">
+                <button type="button" data-len="10" onclick="setLength('10')" class="len-btn px-3 py-1 rounded-full transition">10 câu</button>
+                <button type="button" data-len="20" onclick="setLength('20')" class="len-btn px-3 py-1 rounded-full transition">20 câu</button>
+                <button type="button" data-len="all" onclick="setLength('all')" class="len-btn px-3 py-1 rounded-full transition">Tất cả</button>
+              </div>
+              <button type="button" onclick="startQuiz()" class="cute-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-violet-100 hover:bg-violet-200 text-violet-800 text-xs sm:text-sm font-bold border border-violet-200">
+                <span>🔀</span><span>Trộn câu</span>
+              </button>
+            </div>
+
+            <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+              <span class="text-xs sm:text-sm font-bold text-[#5a789a]">🔊 Nghe loa trước khi chọn</span>
+              <input type="checkbox" id="prelisten-toggle" onchange="togglePrelisten()" class="sr-only" />
+              <span class="switch-track"><span class="switch-thumb"></span></span>
+            </label>
+          </div>
+        </div>
+
+        <div id="quiz-card" class="stationery-card p-5 sm:p-7">
+          <div id="review-banner" class="hidden mb-4 px-4 py-2 rounded-2xl bg-[#fff6cc] border border-amber-300 text-amber-900 text-xs sm:text-sm font-bold flex items-center justify-between gap-2">
+            <span>🔁 Đang ôn lại các câu làm sai</span>
+            <button type="button" onclick="startQuiz()" class="underline hover:text-amber-950">Làm lượt mới</button>
+          </div>
+
+          <div class="flex items-center justify-between gap-2 flex-wrap mb-3">
+            <div class="flex items-center gap-2">
+              <span id="stat-counter" class="px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs sm:text-sm font-bold">Câu 1 / 10</span>
+              <span id="q-badge" class="px-3 py-1 rounded-full bg-violet-100 text-violet-800 text-xs font-bold">Unit 1</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs sm:text-sm font-bold">✅ <span id="stat-correct">0</span></span>
+              <span class="px-3 py-1 rounded-full bg-[#fff6cc] text-amber-800 border border-amber-200 text-xs sm:text-sm font-bold">🔥 <span id="stat-streak">0</span></span>
+            </div>
+          </div>
+
+          <div class="w-full h-3 bg-sky-100 rounded-full overflow-hidden mb-5 border border-sky-200/70">
+            <div id="progress-fill" class="h-full rounded-full bg-gradient-to-r from-sky-400 via-blue-400 to-sky-500 transition-all duration-300" style="width: 10%"></div>
+          </div>
+
+          <h2 class="text-base sm:text-lg font-bold text-[#1e3a5f] text-center mb-5">
+            Chọn từ có phần gạch chân phát âm khác với các từ còn lại:
+          </h2>
+
+          <div id="options-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-3.5"></div>
+
+          <div id="explanation-box" class="hidden mt-5 rounded-2xl p-4 sm:p-5 border-2 anim-fade-up">
+            <div class="flex items-center justify-between gap-2 flex-wrap mb-2.5">
+              <div id="exp-status" class="text-base sm:text-lg font-bold"></div>
+              <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-sky-200 text-xs font-bold text-[#5a789a]">Giải thích chi tiết</span>
+            </div>
+            <p id="exp-text" class="text-sm text-[#1e3a5f] font-medium leading-relaxed mb-3.5"></p>
+            <div id="exp-breakdown" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-4"></div>
+            <div class="flex justify-end">
+              <button id="btn-next" type="button" onclick="nextQuestion()" class="cute-btn w-full sm:w-auto px-6 py-3 rounded-full bg-gradient-to-r from-sky-400 to-blue-500 hover:from-sky-500 hover:to-blue-600 text-white font-bold text-sm sm:text-base shadow-md shadow-sky-200">
+                Câu tiếp theo →
+              </button>
+            </div>
+          </div>
+
+          <p class="hidden sm:block text-center text-xs font-semibold text-[#5a789a] mt-4">
+            Mẹo: Nhấn <kbd class="px-1.5 py-0.5 rounded bg-sky-50 border border-sky-200">1</kbd>–<kbd class="px-1.5 py-0.5 rounded bg-sky-50 border border-sky-200">4</kbd> để chọn, <kbd class="px-1.5 py-0.5 rounded bg-sky-50 border border-sky-200">Enter</kbd> hoặc <kbd class="px-1.5 py-0.5 rounded bg-sky-50 border border-sky-200">Space</kbd> để sang câu tiếp theo.
+          </p>
+        </div>
+
+        <div id="result-card" class="hidden stationery-card p-6 sm:p-8 text-center anim-fade-up">
+          <div class="relative w-36 h-36 mx-auto mb-4">
+            <svg class="w-full h-full" viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="50" fill="none" stroke="#e0f0ff" stroke-width="11" />
+              <circle id="score-ring" class="gauge-ring" cx="60" cy="60" r="50" fill="none" stroke="#4fa3f7" stroke-width="11" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="314.16" />
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center">
+              <span id="res-ratio" class="text-2xl sm:text-3xl font-bold text-[#1e3a5f] font-display">0 / 10</span>
+              <span id="res-pct" class="text-xs font-bold text-[#5a789a] mt-0.5">0%</span>
+            </div>
+          </div>
+
+          <h2 id="res-heading" class="text-2xl sm:text-3xl font-semibold text-[#1e3a5f] mb-1">Tuyệt vời!</h2>
+          <p id="res-message" class="text-sm sm:text-base font-medium text-[#5a789a] max-w-md mx-auto mb-6"></p>
+
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <button id="btn-retry-wrong" type="button" onclick="retryWrongQuestions()" class="hidden cute-btn px-5 py-3 rounded-full bg-gradient-to-r from-rose-400 to-pink-500 hover:from-rose-500 hover:to-pink-600 text-white font-bold text-sm sm:text-base shadow-md shadow-rose-200">
+              🔁 Ôn lại 0 câu sai ngay
+            </button>
+            <button type="button" onclick="startQuiz()" class="cute-btn px-5 py-3 rounded-full bg-gradient-to-r from-sky-400 to-blue-500 hover:from-sky-500 hover:to-blue-600 text-white font-bold text-sm sm:text-base shadow-md shadow-sky-200">
+              🔄 Làm lại
+            </button>
+            <button type="button" onclick="switchTab('tips')" class="cute-btn px-5 py-3 rounded-full bg-[#fff6cc] hover:bg-amber-200 text-amber-900 border-2 border-amber-200 font-bold text-sm sm:text-base">
+              💡 Xem TIPS
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="panel-tips" class="hidden space-y-5 anim-fade-up">
+        <article class="stationery-card overflow-hidden">
+          <div class="px-5 py-4 bg-gradient-to-r from-sky-400 to-blue-400 text-white flex items-center justify-between gap-2 flex-wrap">
+            <h2 class="text-xl sm:text-2xl font-semibold">✨ Quy tắc phát âm đuôi -ED</h2>
+            <span class="px-3 py-1 rounded-full bg-white/25 text-xs font-bold">Bấm vào từ để nghe 🔊</span>
+          </div>
+          <div class="p-4 sm:p-6 space-y-3.5">
+            <div class="rounded-2xl bg-sky-50 border-2 border-sky-200 p-4">
+              <div class="flex items-center gap-2.5 flex-wrap mb-1.5">
+                <span class="px-3 py-1 rounded-full bg-sky-500 text-white text-sm font-bold font-display">/ɪd/</span>
+                <span class="text-sm sm:text-base font-bold text-[#1e3a5f]">Tận cùng là: <span class="text-blue-700">t, d</span></span>
+              </div>
+              <p class="text-sm font-semibold text-[#5a789a] mb-2.5">💡 Mẹo nhớ: <span class="text-[#1e3a5f] font-bold">“Tiền Đô”</span> <em>(hoặc “Tôi Đi”)</em></p>
+              <div class="flex flex-wrap gap-2" data-chips="visited,decided,dedicated,started,wanted,attended"></div>
+            </div>
+
+            <div class="rounded-2xl bg-[#fff6cc]/80 border-2 border-amber-200 p-4">
+              <div class="flex items-center gap-2.5 flex-wrap mb-1.5">
+                <span class="px-3 py-1 rounded-full bg-amber-500 text-white text-sm font-bold font-display">/t/</span>
+                <span class="text-sm sm:text-base font-bold text-[#1e3a5f]">Âm vô thanh: <span class="text-amber-800">k, s, sh, p, ch, f (gh/ph), ce, x</span></span>
+              </div>
+              <p class="text-sm font-semibold text-[#5a789a] mb-2.5">💡 Mẹo nhớ: <span class="text-[#1e3a5f] font-bold">“Khi Sang Sông Phải Chờ Thu Phí”</span></p>
+              <div class="flex flex-wrap gap-2" data-chips="watched,washed,replaced,practised,stopped,helped,laughed"></div>
+            </div>
+
+            <div class="rounded-2xl bg-emerald-50 border-2 border-emerald-200 p-4">
+              <div class="flex items-center gap-2.5 flex-wrap mb-1.5">
+                <span class="px-3 py-1 rounded-full bg-emerald-500 text-white text-sm font-bold font-display">/d/</span>
+                <span class="text-sm sm:text-base font-bold text-[#1e3a5f]">Các âm hữu thanh còn lại &amp; nguyên âm</span>
+              </div>
+              <p class="text-sm font-semibold text-[#5a789a] mb-2.5">💡 Mẹo nhớ: <span class="text-[#1e3a5f] font-bold">“Còn lại đọc /d/”</span></p>
+              <div class="flex flex-wrap gap-2" data-chips="preserved,damaged,occupied,improved,explored,cleaned,stayed"></div>
+            </div>
+
+            <div class="rounded-2xl bg-violet-50 border border-violet-200 px-4 py-3 text-xs sm:text-sm font-semibold text-violet-950">
+              📌 <strong>Lưu ý nhỏ:</strong> Chú ý <strong>âm cuối khi phát âm</strong>, không chỉ nhìn chữ viết:
+              <code class="px-1.5 py-0.5 rounded bg-white border border-violet-200">laughed</code> (gh → /f/ → đọc <strong>/t/</strong>),
+              <code class="px-1.5 py-0.5 rounded bg-white border border-violet-200">replaced</code> (ce → /s/ → đọc <strong>/t/</strong>).
+            </div>
+          </div>
+        </article>
+
+        <article class="stationery-card overflow-hidden">
+          <div class="px-5 py-4 bg-gradient-to-r from-violet-400 to-sky-400 text-white flex items-center justify-between gap-2 flex-wrap">
+            <h2 class="text-xl sm:text-2xl font-semibold">✨ Quy tắc phát âm đuôi -S / -ES</h2>
+            <span class="px-3 py-1 rounded-full bg-white/25 text-xs font-bold">Bấm vào từ để nghe 🔊</span>
+          </div>
+          <div class="p-4 sm:p-6 space-y-3.5">
+            <div class="rounded-2xl bg-sky-50 border-2 border-sky-200 p-4">
+              <div class="flex items-center gap-2.5 flex-wrap mb-1.5">
+                <span class="px-3 py-1 rounded-full bg-sky-500 text-white text-sm font-bold font-display">/s/</span>
+                <span class="text-sm sm:text-base font-bold text-[#1e3a5f]">Âm vô thanh: <span class="text-blue-700">th (/θ/), f (gh/ph), k, p, t</span></span>
+              </div>
+              <p class="text-sm font-semibold text-[#5a789a] mb-2.5">💡 Mẹo nhớ: <span class="text-[#1e3a5f] font-bold">“Thời Phong Kiến Phương Tây”</span></p>
+              <div class="flex flex-wrap gap-2" data-chips="habits,tents,lamps,books,roofs,snacks,months"></div>
+            </div>
+
+            <div class="rounded-2xl bg-[#ffe4e6]/70 border-2 border-rose-200 p-4">
+              <div class="flex items-center gap-2.5 flex-wrap mb-1.5">
+                <span class="px-3 py-1 rounded-full bg-rose-500 text-white text-sm font-bold font-display">/ɪz/</span>
+                <span class="text-sm sm:text-base font-bold text-[#1e3a5f]">Âm gió: <span class="text-rose-800">s, ss, sh, ch, x, z, ge, ce</span></span>
+              </div>
+              <p class="text-sm font-semibold text-[#5a789a] mb-2.5">💡 Mẹo nhớ: <span class="text-[#1e3a5f] font-bold">“Sáu Già Chạy Xe SH Zỏm”</span></p>
+              <div class="flex flex-wrap gap-2" data-chips="watches,washes,dishes,classes,boxes,changes,promises"></div>
+            </div>
+
+            <div class="rounded-2xl bg-emerald-50 border-2 border-emerald-200 p-4">
+              <div class="flex items-center gap-2.5 flex-wrap mb-1.5">
+                <span class="px-3 py-1 rounded-full bg-emerald-500 text-white text-sm font-bold font-display">/z/</span>
+                <span class="text-sm sm:text-base font-bold text-[#1e3a5f]">Các âm hữu thanh còn lại &amp; nguyên âm</span>
+              </div>
+              <p class="text-sm font-semibold text-[#5a789a] mb-2.5">💡 Mẹo nhớ: <span class="text-[#1e3a5f] font-bold">“Còn lại đọc /z/”</span></p>
+              <div class="flex flex-wrap gap-2" data-chips="customs,tools,labs,games,bags,goes,plans"></div>
+            </div>
+
+            <div class="rounded-2xl bg-violet-50 border border-violet-200 px-4 py-3 text-xs sm:text-sm font-semibold text-violet-950">
+              📌 <strong>Lưu ý nhỏ:</strong>
+              <code class="px-1.5 py-0.5 rounded bg-white border border-violet-200">months</code> (th → /θ/ → đọc <strong>/s/</strong>),
+              <code class="px-1.5 py-0.5 rounded bg-white border border-violet-200">laughs</code> (gh → /f/ → đọc <strong>/s/</strong>).
+            </div>
+          </div>
+        </article>
+
+        <div class="text-center pt-1 pb-2">
+          <button type="button" onclick="practiceEdS()" class="cute-btn px-7 py-3.5 rounded-full bg-gradient-to-r from-sky-400 via-blue-500 to-violet-500 hover:from-sky-500 hover:to-violet-600 text-white font-bold text-sm sm:text-base shadow-lg shadow-sky-200">
+            🎯 Luyện ngay 12 câu đuôi -ED / -S
+          </button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const FILTERS = [
+      { id: 'all', label: 'Tất cả (42)' },
+      { id: 'u1', label: 'Unit 1' },
+      { id: 'u2', label: 'Unit 2' },
+      { id: 'u3', label: 'Unit 3' },
+      { id: 'u4', label: 'Unit 4' },
+      { id: 'u5', label: 'Unit 5' },
+      { id: 'u6', label: 'Unit 6' },
+      { id: 'eds', label: 'Đuôi -ED / -S' }
+    ];
+
+    const QUESTIONS = [
+      // Unit 1 (5)
+      {
+        id: 1, tag: 'u1', badge: 'Unit 1',
+        options: [
+          { h: 'h<u>a</u>ndicraft', ipa: '/ˈhændikrɑːft/', s: '/æ/', vi: 'đồ thủ công' },
+          { h: '<u>a</u>rtisan', ipa: '/ˌɑːtɪˈzæn/', s: '/ɑː/', vi: 'nghệ nhân', ok: true },
+          { h: 'c<u>a</u>ttle', ipa: '/ˈkætl/', s: '/æ/', vi: 'gia súc' },
+          { h: 'p<u>a</u>ck', ipa: '/pæk/', s: '/æ/', vi: 'đóng gói' }
+        ],
+        exp: '“artisan” có cụm “ar” phát âm là /ɑː/, trong khi 3 từ còn lại phát âm là /æ/.'
+      },
+      {
+        id: 2, tag: 'u1', badge: 'Unit 1',
+        options: [
+          { h: 'b<u>a</u>d', ipa: '/bæd/', s: '/æ/', vi: 'tệ' },
+          { h: 'c<u>a</u>rt', ipa: '/kɑːt/', s: '/ɑː/', vi: 'xe đẩy', ok: true },
+          { h: 'ch<u>a</u>t', ipa: '/tʃæt/', s: '/æ/', vi: 'trò chuyện' },
+          { h: 'm<u>a</u>tch', ipa: '/mætʃ/', s: '/æ/', vi: 'trận đấu' }
+        ],
+        exp: '“cart” phát âm là /ɑː/ (cụm “ar”), còn “bad, chat, match” phát âm là /æ/.'
+      },
+      {
+        id: 3, tag: 'u1', badge: 'Unit 1',
+        options: [
+          { h: 'g<u>a</u>rbage', ipa: '/ˈɡɑːbɪdʒ/', s: '/ɑː/', vi: 'rác thải' },
+          { h: 'p<u>a</u>rk', ipa: '/pɑːk/', s: '/ɑː/', vi: 'công viên' },
+          { h: 'h<u>a</u>rm', ipa: '/hɑːm/', s: '/ɑː/', vi: 'gây hại' },
+          { h: 'm<u>a</u>rry', ipa: '/ˈmæri/', s: '/æ/', vi: 'kết hôn', ok: true }
+        ],
+        exp: '“marry” phát âm là /æ/ (trước “rr”), còn 3 từ còn lại phát âm là /ɑː/.'
+      },
+      {
+        id: 4, tag: 'u1', badge: 'Unit 1',
+        options: [
+          { h: 'br<u>ea</u>d', ipa: '/bred/', s: '/e/', vi: 'bánh mì' },
+          { h: 'h<u>ea</u>lth', ipa: '/helθ/', s: '/e/', vi: 'sức khỏe' },
+          { h: 'm<u>ea</u>t', ipa: '/miːt/', s: '/iː/', vi: 'thịt', ok: true },
+          { h: 'h<u>ea</u>vy', ipa: '/ˈhevi/', s: '/e/', vi: 'nặng' }
+        ],
+        exp: '“meat” có phần “ea” đọc là /iː/, còn “bread, health, heavy” đọc là /e/.'
+      },
+      {
+        id: 5, tag: 'u1', badge: 'Unit 1',
+        options: [
+          { h: 'ch<u>a</u>rt', ipa: '/tʃɑːt/', s: '/ɑː/', vi: 'biểu đồ' },
+          { h: 'c<u>a</u>lm', ipa: '/kɑːm/', s: '/ɑː/', vi: 'bình tĩnh' },
+          { h: 'sp<u>a</u>', ipa: '/spɑː/', s: '/ɑː/', vi: 'tiệm spa' },
+          { h: 'wr<u>a</u>p', ipa: '/ræp/', s: '/æ/', vi: 'gói, bọc', ok: true }
+        ],
+        exp: '“wrap” phát âm là /æ/, trong khi “chart, calm, spa” đều phát âm là /ɑː/.'
+      },
+
+      // Unit 2 (5)
+      {
+        id: 6, tag: 'u2', badge: 'Unit 2',
+        options: [
+          { h: 'cr<u>ow</u>ded', ipa: '/ˈkraʊdɪd/', s: '/aʊ/', vi: 'đông đúc' },
+          { h: 'd<u>ow</u>ntown', ipa: '/ˌdaʊnˈtaʊn/', s: '/aʊ/', vi: 'trung tâm TP' },
+          { h: 'sh<u>ow</u>', ipa: '/ʃəʊ/', s: '/əʊ/', vi: 'buổi diễn', ok: true },
+          { h: 't<u>ow</u>n', ipa: '/taʊn/', s: '/aʊ/', vi: 'thị trấn' }
+        ],
+        exp: '“show” có “ow” đọc là /əʊ/, còn 3 từ còn lại đọc là /aʊ/.'
+      },
+      {
+        id: 7, tag: 'u2', badge: 'Unit 2',
+        options: [
+          { h: 'kn<u>ow</u>', ipa: '/nəʊ/', s: '/əʊ/', vi: 'biết' },
+          { h: 'gr<u>ow</u>', ipa: '/ɡrəʊ/', s: '/əʊ/', vi: 'phát triển' },
+          { h: 'sl<u>ow</u>', ipa: '/sləʊ/', s: '/əʊ/', vi: 'chậm' },
+          { h: 'n<u>ow</u>', ipa: '/naʊ/', s: '/aʊ/', vi: 'bây giờ', ok: true }
+        ],
+        exp: '“now” phát âm là /aʊ/, còn “know, grow, slow” phát âm là /əʊ/.'
+      },
+      {
+        id: 8, tag: 'u2', badge: 'Unit 2',
+        options: [
+          { h: '<u>ou</u>tdoor', ipa: '/ˈaʊtdɔː(r)/', s: '/aʊ/', vi: 'ngoài trời' },
+          { h: 'c<u>ou</u>ncil', ipa: '/ˈkaʊnsl/', s: '/aʊ/', vi: 'hội đồng' },
+          { h: 'c<u>ou</u>ntry', ipa: '/ˈkʌntri/', s: '/ʌ/', vi: 'đất nước', ok: true },
+          { h: 'ab<u>ou</u>t', ipa: '/əˈbaʊt/', s: '/aʊ/', vi: 'về, khoảng' }
+        ],
+        exp: '“country” là ngoại lệ đọc là /ʌ/, còn 3 từ còn lại có “ou” đọc là /aʊ/.'
+      },
+      {
+        id: 9, tag: 'u2', badge: 'Unit 2',
+        options: [
+          { h: 's<u>ea</u>food', ipa: '/ˈsiːfuːd/', s: '/iː/', vi: 'hải sản' },
+          { h: 'w<u>ea</u>r', ipa: '/weə(r)/', s: '/eə/', vi: 'mặc, đội', ok: true },
+          { h: 't<u>ea</u>', ipa: '/tiː/', s: '/iː/', vi: 'trà' },
+          { h: 'h<u>ea</u>t', ipa: '/hiːt/', s: '/iː/', vi: 'sức nóng' }
+        ],
+        exp: '“wear” phát âm là /eə/, còn “seafood, tea, heat” phát âm là /iː/.'
+      },
+      {
+        id: 10, tag: 'u2', badge: 'Unit 2',
+        options: [
+          { h: 'f<u>ai</u>l', ipa: '/feɪl/', s: '/eɪ/', vi: 'thất bại' },
+          { h: 'rep<u>ai</u>r', ipa: '/rɪˈpeə(r)/', s: '/eə/', vi: 'sửa chữa', ok: true },
+          { h: 'w<u>ai</u>ter', ipa: '/ˈweɪtə(r)/', s: '/eɪ/', vi: 'bồi bàn' },
+          { h: 's<u>ai</u>lor', ipa: '/ˈseɪlə(r)/', s: '/eɪ/', vi: 'thủy thủ' }
+        ],
+        exp: '“repair” có cụm “air” đọc là /eə/, còn 3 từ còn lại có “ai” đọc là /eɪ/.'
+      },
+
+      // Unit 3 (5)
+      {
+        id: 11, tag: 'u3', badge: 'Unit 3',
+        options: [
+          { h: '<u>h</u>ealthy', ipa: '/ˈhelθi/', s: '/h/', vi: 'khỏe mạnh' },
+          { h: '<u>h</u>abit', ipa: '/ˈhæbɪt/', s: '/h/', vi: 'thói quen' },
+          { h: '<u>h</u>our', ipa: '/ˈaʊə(r)/', s: 'âm câm', vi: 'giờ', ok: true },
+          { h: '<u>h</u>appiness', ipa: '/ˈhæpinəs/', s: '/h/', vi: 'hạnh phúc' }
+        ],
+        exp: 'Chữ “h” trong “hour” là âm câm (không đọc), còn 3 từ kia đọc là /h/.'
+      },
+      {
+        id: 12, tag: 'u3', badge: 'Unit 3',
+        options: [
+          { h: '<u>h</u>onest', ipa: '/ˈɒnɪst/', s: 'âm câm', vi: 'trung thực', ok: true },
+          { h: '<u>h</u>omework', ipa: '/ˈhəʊmwɜːk/', s: '/h/', vi: 'bài tập về nhà' },
+          { h: '<u>h</u>ospital', ipa: '/ˈhɒspɪtl/', s: '/h/', vi: 'bệnh viện' },
+          { h: '<u>h</u>obby', ipa: '/ˈhɒbi/', s: '/h/', vi: 'sở thích' }
+        ],
+        exp: 'Chữ “h” trong “honest” là âm câm, còn 3 từ còn lại đọc là /h/.'
+      },
+      {
+        id: 13, tag: 'u3', badge: 'Unit 3',
+        options: [
+          { h: 'a<u>h</u>ead', ipa: '/əˈhed/', s: '/h/', vi: 'phía trước' },
+          { h: 'per<u>h</u>aps', ipa: '/pəˈhæps/', s: '/h/', vi: 'có lẽ' },
+          { h: '<u>h</u>onour', ipa: '/ˈɒnə(r)/', s: 'âm câm', vi: 'vinh dự', ok: true },
+          { h: '<u>h</u>ead', ipa: '/hed/', s: '/h/', vi: 'cái đầu' }
+        ],
+        exp: '“honour” có chữ “h” câm, còn “ahead, perhaps, head” phát âm là /h/.'
+      },
+      {
+        id: 14, tag: 'u3', badge: 'Unit 3',
+        options: [
+          { h: '<u>wh</u>ose', ipa: '/huːz/', s: '/h/', vi: 'của ai' },
+          { h: '<u>wh</u>ole', ipa: '/həʊl/', s: '/h/', vi: 'toàn bộ' },
+          { h: '<u>wh</u>om', ipa: '/huːm/', s: '/h/', vi: 'ai' },
+          { h: '<u>wh</u>ere', ipa: '/weə(r)/', s: '/w/', vi: 'ở đâu', ok: true }
+        ],
+        exp: '“wh + o” trong “whose, whole, whom” đọc là /h/, còn “where” đọc là /w/.'
+      },
+      {
+        id: 15, tag: 'u3', badge: 'Unit 3',
+        options: [
+          { h: '<u>h</u>eart', ipa: '/hɑːt/', s: '/h/', vi: 'trái tim' },
+          { h: '<u>h</u>ealth', ipa: '/helθ/', s: '/h/', vi: 'sức khỏe' },
+          { h: 'ex<u>h</u>aust', ipa: '/ɪɡˈzɔːst/', s: 'âm câm', vi: 'khí thải', ok: true },
+          { h: '<u>h</u>elp', ipa: '/help/', s: '/h/', vi: 'giúp đỡ' }
+        ],
+        exp: 'Chữ “h” sau tiền tố “ex-” trong “exhaust” là âm câm, 3 từ kia đọc là /h/.'
+      },
+
+      // Unit 4 (5)
+      {
+        id: 16, tag: 'u4', badge: 'Unit 4',
+        options: [
+          { h: '<u>c</u>ustom', ipa: '/ˈkʌstəm/', s: '/k/', vi: 'phong tục' },
+          { h: '<u>c</u>ommunal', ipa: '/kəˈmjuːnl/', s: '/k/', vi: 'thuộc cộng đồng' },
+          { h: '<u>c</u>astle', ipa: '/ˈkɑːsl/', s: '/k/', vi: 'lâu đài' },
+          { h: '<u>c</u>entre', ipa: '/ˈsentə(r)/', s: '/s/', vi: 'trung tâm', ok: true }
+        ],
+        exp: 'Chữ “c” đứng trước “e, i, y” đọc là /s/ (“centre”), còn 3 từ kia đọc là /k/.'
+      },
+      {
+        id: 17, tag: 'u4', badge: 'Unit 4',
+        options: [
+          { h: '<u>l</u>andscape', ipa: '/ˈlændskeɪp/', s: '/l/', vi: 'phong cảnh' },
+          { h: '<u>l</u>ocal', ipa: '/ˈləʊkl/', s: '/l/', vi: 'địa phương' },
+          { h: '<u>l</u>emon', ipa: '/ˈlemən/', s: '/l/', vi: 'quả chanh' },
+          { h: 'pa<u>l</u>m', ipa: '/pɑːm/', s: 'âm câm', vi: 'cây cọ', ok: true }
+        ],
+        exp: 'Chữ “l” trong “palm” là âm câm, còn 3 từ còn lại phát âm rõ là /l/.'
+      },
+      {
+        id: 18, tag: 'u4', badge: 'Unit 4',
+        options: [
+          { h: '<u>l</u>ife', ipa: '/laɪf/', s: '/l/', vi: 'cuộc sống' },
+          { h: 'wa<u>l</u>k', ipa: '/wɔːk/', s: 'âm câm', vi: 'đi bộ', ok: true },
+          { h: '<u>l</u>ight', ipa: '/laɪt/', s: '/l/', vi: 'ánh sáng' },
+          { h: '<u>l</u>ive', ipa: '/lɪv/', s: '/l/', vi: 'sống' }
+        ],
+        exp: 'Chữ “l” trong “walk” là âm câm (giống “talk, chalk”), 3 từ kia đọc là /l/.'
+      },
+      {
+        id: 19, tag: 'u4', badge: 'Unit 4',
+        options: [
+          { h: 'mon<u>u</u>ment', ipa: '/ˈmɒnjumənt/', s: '/ju/', vi: 'tượng đài', ok: true },
+          { h: 'c<u>u</u>stom', ipa: '/ˈkʌstəm/', s: '/ʌ/', vi: 'phong tục' },
+          { h: 'c<u>u</u>lture', ipa: '/ˈkʌltʃə(r)/', s: '/ʌ/', vi: 'văn hóa' },
+          { h: 'p<u>u</u>blic', ipa: '/ˈpʌblɪk/', s: '/ʌ/', vi: 'công cộng' }
+        ],
+        exp: '“monument” có “u” đọc là /ju/, còn “custom, culture, public” đọc là /ʌ/.'
+      },
+      {
+        id: 20, tag: 'u4', badge: 'Unit 4',
+        options: [
+          { h: 'ta<u>l</u>k', ipa: '/tɔːk/', s: 'âm câm', vi: 'nói chuyện' },
+          { h: 'ca<u>l</u>m', ipa: '/kɑːm/', s: 'âm câm', vi: 'bình tĩnh' },
+          { h: 'ha<u>l</u>f', ipa: '/hɑːf/', s: 'âm câm', vi: 'một nửa' },
+          { h: 'ma<u>l</u>l', ipa: '/mɔːl/', s: '/l/', vi: 'trung tâm mua sắm', ok: true }
+        ],
+        exp: '“talk, calm, half” đều có “l” câm, còn “mall” phát âm là /l/.'
+      },
+
+      // Unit 5 (5)
+      {
+        id: 21, tag: 'u5', badge: 'Unit 5',
+        options: [
+          { h: '<u>w</u>atch', ipa: '/wɒtʃ/', s: '/w/', vi: 'xem' },
+          { h: '<u>w</u>ildlife', ipa: '/ˈwaɪldlaɪf/', s: '/w/', vi: 'động vật hoang dã' },
+          { h: '<u>w</u>rite', ipa: '/raɪt/', s: 'âm câm', vi: 'viết', ok: true },
+          { h: '<u>w</u>onderful', ipa: '/ˈwʌndəfl/', s: '/w/', vi: 'tuyệt vời' }
+        ],
+        exp: 'Tổ hợp “wr-” ở đầu từ luôn có “w” câm (“write”), còn 3 từ kia đọc là /w/.'
+      },
+      {
+        id: 22, tag: 'u5', badge: 'Unit 5',
+        options: [
+          { h: '<u>w</u>orkshop', ipa: '/ˈwɜːkʃɒp/', s: '/w/', vi: 'xưởng' },
+          { h: '<u>w</u>eather', ipa: '/ˈweðə(r)/', s: '/w/', vi: 'thời tiết' },
+          { h: '<u>w</u>rong', ipa: '/rɒŋ/', s: 'âm câm', vi: 'sai', ok: true },
+          { h: '<u>w</u>in', ipa: '/wɪn/', s: '/w/', vi: 'chiến thắng' }
+        ],
+        exp: '“wrong” bắt đầu bằng “wr-” nên “w” bị câm, 3 từ kia đọc là /w/.'
+      },
+      {
+        id: 23, tag: 'u5', badge: 'Unit 5',
+        options: [
+          { h: '<u>w</u>here', ipa: '/weə(r)/', s: '/w/', vi: 'ở đâu' },
+          { h: '<u>w</u>heel', ipa: '/wiːl/', s: '/w/', vi: 'bánh xe' },
+          { h: '<u>w</u>hether', ipa: '/ˈweðə(r)/', s: '/w/', vi: 'liệu rằng' },
+          { h: '<u>w</u>ho', ipa: '/huː/', s: 'âm câm', vi: 'ai', ok: true }
+        ],
+        exp: 'Trong “who” (cụm “wh + o”), chữ “w” câm (chỉ đọc /h/), 3 từ kia đọc là /w/.'
+      },
+      {
+        id: 24, tag: 'u5', badge: 'Unit 5',
+        options: [
+          { h: '<u>y</u>ogurt', ipa: '/ˈjɒɡət/', s: '/j/', vi: 'sữa chua' },
+          { h: '<u>y</u>ear', ipa: '/jɪə(r)/', s: '/j/', vi: 'năm' },
+          { h: '<u>y</u>oung', ipa: '/jʌŋ/', s: '/j/', vi: 'trẻ' },
+          { h: '<u>j</u>oyful', ipa: '/ˈdʒɔɪfl/', s: '/dʒ/', vi: 'vui vẻ', ok: true }
+        ],
+        exp: 'Chữ “j” trong “joyful” đọc là /dʒ/, còn chữ “y” trong 3 từ kia đọc là /j/.'
+      },
+      {
+        id: 25, tag: 'u5', badge: 'Unit 5',
+        options: [
+          { h: 'sand<u>w</u>ich', ipa: '/ˈsænwɪtʃ/', s: '/w/', vi: 'bánh mì kẹp' },
+          { h: 'a<u>w</u>ard', ipa: '/əˈwɔːd/', s: '/w/', vi: 'giải thưởng' },
+          { h: 'a<u>w</u>ay', ipa: '/əˈweɪ/', s: '/w/', vi: 'xa' },
+          { h: 'ans<u>w</u>er', ipa: '/ˈɑːnsə(r)/', s: 'âm câm', vi: 'trả lời', ok: true }
+        ],
+        exp: '“answer” là từ hay gặp có âm “w” câm, còn 3 từ kia đọc là /w/.'
+      },
+
+      // Unit 6 (5)
+      {
+        id: 26, tag: 'u6', badge: 'Unit 6',
+        options: [
+          { h: '<u>g</u>eneration', ipa: '/ˌdʒenəˈreɪʃn/', s: '/dʒ/', vi: 'thế hệ', ok: true },
+          { h: '<u>g</u>ap', ipa: '/ɡæp/', s: '/ɡ/', vi: 'khoảng cách' },
+          { h: '<u>g</u>ame', ipa: '/ɡeɪm/', s: '/ɡ/', vi: 'trò chơi' },
+          { h: '<u>g</u>ive', ipa: '/ɡɪv/', s: '/ɡ/', vi: 'cho, tặng' }
+        ],
+        exp: 'Chữ “g” đứng trước “e” trong “generation” đọc là /dʒ/, còn 3 từ kia đọc là /ɡ/.'
+      },
+      {
+        id: 27, tag: 'u6', badge: 'Unit 6',
+        options: [
+          { h: '<u>fl</u>at', ipa: '/flæt/', s: '/fl/', vi: 'căn hộ' },
+          { h: '<u>fl</u>ute', ipa: '/fluːt/', s: '/fl/', vi: 'cây sáo' },
+          { h: '<u>fl</u>ight', ipa: '/flaɪt/', s: '/fl/', vi: 'chuyến bay' },
+          { h: '<u>fr</u>esh', ipa: '/freʃ/', s: '/fr/', vi: 'tươi mát', ok: true }
+        ],
+        exp: '“fresh” bắt đầu bằng cụm phụ âm /fr/, còn 3 từ còn lại bắt đầu bằng /fl/.'
+      },
+      {
+        id: 28, tag: 'u6', badge: 'Unit 6',
+        options: [
+          { h: '<u>fr</u>eedom', ipa: '/ˈfriːdəm/', s: '/fr/', vi: 'tự do' },
+          { h: '<u>fr</u>agrance', ipa: '/ˈfreɪɡrəns/', s: '/fr/', vi: 'hương thơm' },
+          { h: '<u>fr</u>iendly', ipa: '/ˈfrendli/', s: '/fr/', vi: 'thân thiện' },
+          { h: '<u>fl</u>ower', ipa: '/ˈflaʊə(r)/', s: '/fl/', vi: 'bông hoa', ok: true }
+        ],
+        exp: '“flower” bắt đầu bằng cụm /fl/, còn “freedom, fragrance, friendly” bắt đầu bằng /fr/.'
+      },
+      {
+        id: 29, tag: 'u6', badge: 'Unit 6',
+        options: [
+          { h: 's<u>u</u>pport', ipa: '/səˈpɔːt/', s: '/ə/', vi: 'hỗ trợ', ok: true },
+          { h: '<u>u</u>niform', ipa: '/ˈjuːnɪfɔːm/', s: '/juː/', vi: 'đồng phục' },
+          { h: '<u>u</u>seful', ipa: '/ˈjuːsfl/', s: '/juː/', vi: 'hữu ích' },
+          { h: '<u>u</u>nit', ipa: '/ˈjuːnɪt/', s: '/juː/', vi: 'đơn vị bài học' }
+        ],
+        exp: '“support” nhấn âm 2 nên “u” ở âm 1 đọc là /ə/, còn 3 từ kia đọc là /juː/.'
+      },
+      {
+        id: 30, tag: 'u6', badge: 'Unit 6',
+        options: [
+          { h: '<u>th</u>e', ipa: '/ðə/', s: '/ð/', vi: 'cái đó' },
+          { h: '<u>th</u>at', ipa: '/ðæt/', s: '/ð/', vi: 'kia' },
+          { h: '<u>th</u>ink', ipa: '/θɪŋk/', s: '/θ/', vi: 'suy nghĩ', ok: true },
+          { h: '<u>th</u>ese', ipa: '/ðiːz/', s: '/ð/', vi: 'những cái này' }
+        ],
+        exp: '“think” phát âm là /θ/ (vô thanh), còn “the, that, these” phát âm là /ð/ (hữu thanh).'
+      },
+
+      // Đuôi -ED / -S (12)
+      {
+        id: 31, tag: 'eds', badge: 'Đuôi -ED',
+        options: [
+          { h: 'preserv<u>ed</u>', ipa: '/prɪˈzɜːvd/', s: '/d/', vi: 'bảo tồn' },
+          { h: 'damag<u>ed</u>', ipa: '/ˈdæmɪdʒd/', s: '/d/', vi: 'hư hại' },
+          { h: 'occupi<u>ed</u>', ipa: '/ˈɒkjupaɪd/', s: '/d/', vi: 'chiếm giữ' },
+          { h: 'dedicat<u>ed</u>', ipa: '/ˈdedɪkeɪtɪd/', s: '/ɪd/', vi: 'tận tụy', ok: true }
+        ],
+        exp: '“dedicate” kết thúc bằng âm /t/ → thêm “-ed” đọc là /ɪd/ (“Tiền Đô”). 3 từ kia đọc là /d/.'
+      },
+      {
+        id: 32, tag: 'eds', badge: 'Đuôi -ED',
+        options: [
+          { h: 'replac<u>ed</u>', ipa: '/rɪˈpleɪst/', s: '/t/', vi: 'thay thế' },
+          { h: 'practis<u>ed</u>', ipa: '/ˈpræktɪst/', s: '/t/', vi: 'luyện tập' },
+          { h: 'stress<u>ed</u>', ipa: '/strest/', s: '/t/', vi: 'căng thẳng' },
+          { h: 'improv<u>ed</u>', ipa: '/ɪmˈpruːvd/', s: '/d/', vi: 'cải thiện', ok: true }
+        ],
+        exp: '“improve” kết thúc bằng âm hữu thanh /v/ → đọc là /d/. 3 từ kia kết thúc bằng âm /s/ → đọc là /t/.'
+      },
+      {
+        id: 33, tag: 'eds', badge: 'Đuôi -ED',
+        options: [
+          { h: 'visit<u>ed</u>', ipa: '/ˈvɪzɪtɪd/', s: '/ɪd/', vi: 'thăm' },
+          { h: 'want<u>ed</u>', ipa: '/ˈwɒntɪd/', s: '/ɪd/', vi: 'muốn' },
+          { h: 'decid<u>ed</u>', ipa: '/dɪˈsaɪdɪd/', s: '/ɪd/', vi: 'quyết định' },
+          { h: 'explor<u>ed</u>', ipa: '/ɪkˈsplɔːd/', s: '/d/', vi: 'khám phá', ok: true }
+        ],
+        exp: '“visited, wanted, decided” kết thúc bằng /t, d/ → đọc /ɪd/. “explored” đọc là /d/.'
+      },
+      {
+        id: 34, tag: 'eds', badge: 'Đuôi -ED',
+        options: [
+          { h: 'watch<u>ed</u>', ipa: '/wɒtʃt/', s: '/t/', vi: 'xem' },
+          { h: 'wash<u>ed</u>', ipa: '/wɒʃt/', s: '/t/', vi: 'rửa' },
+          { h: 'look<u>ed</u>', ipa: '/lʊkt/', s: '/t/', vi: 'nhìn' },
+          { h: 'clean<u>ed</u>', ipa: '/kliːnd/', s: '/d/', vi: 'lau dọn', ok: true }
+        ],
+        exp: '“clean” kết thúc bằng âm hữu thanh /n/ → đọc /d/. 3 từ kia kết thúc bằng /tʃ, ʃ, k/ → đọc /t/.'
+      },
+      {
+        id: 35, tag: 'eds', badge: 'Đuôi -ED',
+        options: [
+          { h: 'stopp<u>ed</u>', ipa: '/stɒpt/', s: '/t/', vi: 'dừng lại' },
+          { h: 'help<u>ed</u>', ipa: '/helpt/', s: '/t/', vi: 'giúp đỡ' },
+          { h: 'laugh<u>ed</u>', ipa: '/lɑːft/', s: '/t/', vi: 'cười' },
+          { h: 'stay<u>ed</u>', ipa: '/steɪd/', s: '/d/', vi: 'ở lại', ok: true }
+        ],
+        exp: 'Chú ý “laugh” tận cùng là âm /f/ → “laughed” đọc /t/. Chỉ có “stayed” đọc là /d/.'
+      },
+      {
+        id: 36, tag: 'eds', badge: 'Đuôi -ED',
+        options: [
+          { h: 'start<u>ed</u>', ipa: '/ˈstɑːtɪd/', s: '/ɪd/', vi: 'bắt đầu' },
+          { h: 'need<u>ed</u>', ipa: '/ˈniːdɪd/', s: '/ɪd/', vi: 'cần' },
+          { h: 'attend<u>ed</u>', ipa: '/əˈtendɪd/', s: '/ɪd/', vi: 'tham dự' },
+          { h: 'perform<u>ed</u>', ipa: '/pəˈfɔːmd/', s: '/d/', vi: 'biểu diễn', ok: true }
+        ],
+        exp: '“perform” tận cùng bằng âm hữu thanh /m/ → đọc /d/. 3 từ kia tận cùng /t, d/ → đọc /ɪd/.'
+      },
+      {
+        id: 37, tag: 'eds', badge: 'Đuôi -S',
+        options: [
+          { h: 'habit<u>s</u>', ipa: '/ˈhæbɪts/', s: '/s/', vi: 'thói quen' },
+          { h: 'tent<u>s</u>', ipa: '/tents/', s: '/s/', vi: 'lều' },
+          { h: 'lamp<u>s</u>', ipa: '/læmps/', s: '/s/', vi: 'đèn' },
+          { h: 'custom<u>s</u>', ipa: '/ˈkʌstəmz/', s: '/z/', vi: 'phong tục', ok: true }
+        ],
+        exp: '“custom” kết thúc bằng âm hữu thanh /m/ → đọc /z/. 3 từ kia kết thúc bằng /t, p/ → đọc /s/.'
+      },
+      {
+        id: 38, tag: 'eds', badge: 'Đuôi -S',
+        options: [
+          { h: 'book<u>s</u>', ipa: '/bʊks/', s: '/s/', vi: 'sách' },
+          { h: 'map<u>s</u>', ipa: '/mæps/', s: '/s/', vi: 'bản đồ' },
+          { h: 'roof<u>s</u>', ipa: '/ruːfs/', s: '/s/', vi: 'mái nhà' },
+          { h: 'bag<u>s</u>', ipa: '/bæɡz/', s: '/z/', vi: 'túi xách', ok: true }
+        ],
+        exp: '“bag” kết thúc bằng âm hữu thanh /ɡ/ → đọc /z/. 3 từ kia thuộc nhóm /k, p, f/ → đọc /s/.'
+      },
+      {
+        id: 39, tag: 'eds', badge: 'Đuôi -ES',
+        options: [
+          { h: 'watch<u>es</u>', ipa: '/ˈwɒtʃɪz/', s: '/ɪz/', vi: 'đồng hồ / xem' },
+          { h: 'wash<u>es</u>', ipa: '/ˈwɒʃɪz/', s: '/ɪz/', vi: 'rửa' },
+          { h: 'box<u>es</u>', ipa: '/ˈbɒksɪz/', s: '/ɪz/', vi: 'chiếc hộp' },
+          { h: 'go<u>es</u>', ipa: '/ɡəʊz/', s: '/z/', vi: 'đi', ok: true }
+        ],
+        exp: '“go” kết thúc bằng nguyên âm /əʊ/ → “goes” đọc là /z/. 3 từ kia thuộc nhóm âm gió → đọc /ɪz/.'
+      },
+      {
+        id: 40, tag: 'eds', badge: 'Đuôi -S',
+        options: [
+          { h: 'tool<u>s</u>', ipa: '/tuːlz/', s: '/z/', vi: 'công cụ' },
+          { h: 'lab<u>s</u>', ipa: '/læbz/', s: '/z/', vi: 'phòng thí nghiệm' },
+          { h: 'game<u>s</u>', ipa: '/ɡeɪmz/', s: '/z/', vi: 'trò chơi' },
+          { h: 'snack<u>s</u>', ipa: '/snæks/', s: '/s/', vi: 'đồ ăn vặt', ok: true }
+        ],
+        exp: '“snack” kết thúc bằng âm vô thanh /k/ → đọc /s/. 3 từ kia đọc là /z/.'
+      },
+      {
+        id: 41, tag: 'eds', badge: 'Đuôi -ES / -S',
+        options: [
+          { h: 'bus<u>es</u>', ipa: '/ˈbʌsɪz/', s: '/ɪz/', vi: 'xe buýt' },
+          { h: 'class<u>es</u>', ipa: '/ˈklɑːsɪz/', s: '/ɪz/', vi: 'lớp học' },
+          { h: 'dish<u>es</u>', ipa: '/ˈdɪʃɪz/', s: '/ɪz/', vi: 'món ăn' },
+          { h: 'bike<u>s</u>', ipa: '/baɪks/', s: '/s/', vi: 'xe đạp', ok: true }
+        ],
+        exp: '“bike” kết thúc bằng âm /k/ → “bikes” đọc là /s/. 3 từ kia kết thúc bằng /s, ʃ/ → đọc /ɪz/.'
+      },
+      {
+        id: 42, tag: 'eds', badge: 'Đuôi -ES / -S',
+        options: [
+          { h: 'miss<u>es</u>', ipa: '/ˈmɪsɪz/', s: '/ɪz/', vi: 'nhớ / bỏ lỡ' },
+          { h: 'chang<u>es</u>', ipa: '/ˈtʃeɪndʒɪz/', s: '/ɪz/', vi: 'thay đổi' },
+          { h: 'promis<u>es</u>', ipa: '/ˈprɒmɪsɪz/', s: '/ɪz/', vi: 'lời hứa' },
+          { h: 'plan<u>s</u>', ipa: '/plænz/', s: '/z/', vi: 'kế hoạch', ok: true }
+        ],
+        exp: '“plan” kết thúc bằng âm hữu thanh /n/ → đọc /z/. 3 từ kia kết thúc bằng /s, dʒ/ → đọc /ɪz/.'
+      }
+    ];
+
+    const LETTERS = ['A', 'B', 'C', 'D'];
+    let currentTab = 'quiz';
+    let selectedFilter = 'all';
+    let sessionLength = '10';
+    let prelisten = false;
+    let isMuted = false;
+
+    let quizList = [];
+    let currentIndex = 0;
+    let currentOptions = [];
+    let correctCount = 0;
+    let streak = 0;
+    let answered = false;
+    let wrongList = [];
+    let isReviewRound = false;
+    let audioCtx = null;
+    let toastTimer = null;
+
+    function stripHtml(html) {
+      return html.replace(/<[^>]*>/g, '');
+    }
+
+    function shuffle(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-3');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-3');
+        el.classList.remove('opacity-100', 'translate-y-0');
+      }, 2000);
+    }
+
+    function playSFX(type) {
+      if (isMuted) return;
+      try {
+        if (!audioCtx) {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (AC) audioCtx = new AC();
+        }
+        if (!audioCtx) return;
+        if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+        const now = audioCtx.currentTime;
+
+        if (type === 'ok') {
+          [523.25, 659.25, 783.99].forEach((freq, i) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now + i * 0.06);
+            gain.gain.setValueAtTime(0.1, now + i * 0.06);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.06 + 0.2);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + i * 0.06);
+            osc.stop(now + i * 0.06 + 0.22);
+          });
+        } else if (type === 'no') {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(200, now);
+          osc.frequency.exponentialRampToValueAtTime(135, now + 0.2);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.23);
+        } else if (type === 'win') {
+          [523.25, 659.25, 783.99, 1046.5].forEach((freq, i) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now + i * 0.085);
+            gain.gain.setValueAtTime(0.11, now + i * 0.085);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.085 + 0.32);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + i * 0.085);
+            osc.stop(now + i * 0.085 + 0.34);
+          });
+        }
+      } catch (e) {}
+    }
+
+    function speakWord(text) {
+      if (!('speechSynthesis' in window)) {
+        showToast('Trình duyệt hiện tại không hỗ trợ đọc phát âm.');
+        return;
+      }
+      try {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        const voices = window.speechSynthesis.getVoices();
+        const enVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+        if (enVoice) {
+          utter.voice = enVoice;
+          utter.lang = enVoice.lang;
+        } else {
+          utter.lang = 'en-US';
+        }
+        utter.rate = 0.94;
+        window.speechSynthesis.speak(utter);
+      } catch (e) {}
+    }
+
+    function toggleMute() {
+      isMuted = !isMuted;
+      document.getElementById('mute-icon').textContent = isMuted ? '🔇' : '🔊';
+      document.getElementById('mute-text').textContent = isMuted ? 'Đã tắt' : 'Âm thanh';
+    }
+
+    function launchConfetti() {
+      const canvas = document.getElementById('confetti-canvas');
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      const colors = ['#4fa3f7', '#3b82f6', '#fbbf24', '#34d399', '#fb7185', '#a78bfa'];
+      const pieces = Array.from({ length: 80 }, () => ({
+        x: Math.random() * canvas.width,
+        y: -20 - Math.random() * 120,
+        w: 7 + Math.random() * 6,
+        h: 4 + Math.random() * 5,
+        dx: (Math.random() - 0.5) * 4,
+        dy: 3 + Math.random() * 4,
+        rot: Math.random() * 360,
+        dRot: (Math.random() - 0.5) * 10,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      }));
+      let frame = 0;
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        pieces.forEach(p => {
+          p.x += p.dx;
+          p.y += p.dy;
+          p.rot += p.dRot;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rot * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          ctx.restore();
+        });
+        frame++;
+        if (frame < 95) requestAnimationFrame(draw);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      draw();
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      const quizTab = document.getElementById('tab-quiz');
+      const tipsTab = document.getElementById('tab-tips');
+      const quizPanel = document.getElementById('panel-quiz');
+      const tipsPanel = document.getElementById('panel-tips');
+
+      if (tab === 'quiz') {
+        quizTab.className = 'cute-btn px-5 sm:px-7 py-2.5 rounded-full text-sm sm:text-base font-bold bg-gradient-to-r from-sky-400 to-blue-500 text-white shadow-md shadow-sky-200';
+        tipsTab.className = 'cute-btn px-6 sm:px-8 py-2.5 rounded-full text-sm sm:text-base font-bold text-[#5a789a] hover:text-[#1e3a5f] hover:bg-white/80';
+        quizPanel.classList.remove('hidden');
+        tipsPanel.classList.add('hidden');
+      } else {
+        tipsTab.className = 'cute-btn px-6 sm:px-8 py-2.5 rounded-full text-sm sm:text-base font-bold bg-gradient-to-r from-sky-400 to-blue-500 text-white shadow-md shadow-sky-200';
+        quizTab.className = 'cute-btn px-5 sm:px-7 py-2.5 rounded-full text-sm sm:text-base font-bold text-[#5a789a] hover:text-[#1e3a5f] hover:bg-white/80';
+        tipsPanel.classList.remove('hidden');
+        quizPanel.classList.add('hidden');
+      }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    }
+
+    function renderFilterPills() {
+      const wrap = document.getElementById('filter-pills');
+      wrap.innerHTML = FILTERS.map(f => {
+        const active = selectedFilter === f.id;
+        const cls = active
+          ? 'bg-sky-500 text-white border-sky-500 shadow-sm shadow-sky-200'
+          : 'bg-white hover:bg-sky-50 text-[#1e3a5f] border-[#d6e9ff]';
+        return `<button type="button" onclick="selectFilter('${f.id}')" class="cute-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold border-2 ${cls}">${f.label}</button>`;
+      }).join('');
+    }
+
+    function updateLengthPills() {
+      document.querySelectorAll('.len-btn').forEach(btn => {
+        if (btn.dataset.len === sessionLength) {
+          btn.className = 'len-btn px-3 py-1 rounded-full transition bg-white text-blue-600 shadow-sm';
+        } else {
+          btn.className = 'len-btn px-3 py-1 rounded-full transition text-[#5a789a] hover:text-[#1e3a5f]';
+        }
+      });
+    }
+
+    function selectFilter(id) {
+      selectedFilter = id;
+      sessionLength = id === 'all' ? '10' : 'all';
+      renderFilterPills();
+      updateLengthPills();
+      startQuiz();
+    }
+
+    function setLength(len) {
+      sessionLength = len;
+      updateLengthPills();
+      startQuiz();
+    }
+
+    function togglePrelisten() {
+      prelisten = document.getElementById('prelisten-toggle').checked;
+      refreshOptionSpeakers();
+    }
+
+    function startQuiz(customList = null) {
+      isReviewRound = Array.isArray(customList);
+      let pool = isReviewRound
+        ? [...customList]
+        : (selectedFilter === 'all' ? [...QUESTIONS] : QUESTIONS.filter(q => q.tag === selectedFilter));
+
+      pool = shuffle(pool);
+      if (!isReviewRound && sessionLength !== 'all') {
+        pool = pool.slice(0, Math.min(parseInt(sessionLength, 10), pool.length));
+      }
+
+      quizList = pool;
+      currentIndex = 0;
+      correctCount = 0;
+      streak = 0;
+      answered = false;
+      wrongList = [];
+
+      document.getElementById('review-banner').classList.toggle('hidden', !isReviewRound);
+      document.getElementById('result-card').classList.add('hidden');
+      document.getElementById('quiz-card').classList.remove('hidden');
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      const q = quizList[currentIndex];
+      answered = false;
+      currentOptions = shuffle(q.options);
+
+      document.getElementById('stat-counter').textContent = `Câu ${currentIndex + 1} / ${quizList.length}`;
+      document.getElementById('q-badge').textContent = q.badge;
+      document.getElementById('stat-correct').textContent = correctCount;
+      document.getElementById('stat-streak').textContent = streak;
+      document.getElementById('progress-fill').style.width = `${((currentIndex + 1) / quizList.length) * 100}%`;
+
+      const grid = document.getElementById('options-grid');
+      grid.innerHTML = currentOptions.map((opt, idx) => {
+        const plain = stripHtml(opt.h).replace(/'/g, "\\'");
+        const showSpk = prelisten;
+        return `
+          <div id="opt-${idx}" role="button" tabindex="0" onclick="selectOption(${idx})"
+            class="cute-btn group p-4 rounded-2xl bg-white border-2 border-[#d6e9ff] hover:border-sky-400 hover:bg-sky-50/50 cursor-pointer flex items-center justify-between gap-3 select-none shadow-sm">
+            <div class="flex items-center gap-3 min-w-0">
+              <span id="opt-letter-${idx}" class="w-9 h-9 rounded-full bg-sky-100 group-hover:bg-sky-200 text-blue-700 flex items-center justify-center text-sm font-bold font-display shrink-0">
+                ${LETTERS[idx]}
+              </span>
+              <span class="target-word text-lg sm:text-xl font-bold text-[#1e3a5f] truncate">${opt.h}</span>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <span id="opt-mark-${idx}" class="hidden text-lg"></span>
+              <button type="button" id="opt-spk-${idx}" onclick="event.stopPropagation(); speakWord('${plain}')"
+                class="${showSpk ? 'inline-flex' : 'hidden'} w-9 h-9 rounded-full bg-sky-50 hover:bg-sky-100 border border-sky-200 text-blue-600 items-center justify-center text-sm transition"
+                title="Nghe phát âm" aria-label="Nghe từ ${plain}">
+                🔊
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('explanation-box').classList.add('hidden');
+    }
+
+    function refreshOptionSpeakers() {
+      const show = prelisten || answered;
+      currentOptions.forEach((_, idx) => {
+        const btn = document.getElementById(`opt-spk-${idx}`);
+        if (!btn) return;
+        btn.classList.toggle('hidden', !show);
+        btn.classList.toggle('inline-flex', show);
+      });
+    }
+
+    function selectOption(idx) {
+      if (answered) return;
+      answered = true;
+
+      const q = quizList[currentIndex];
+      const chosen = currentOptions[idx];
+      const isRight = Boolean(chosen.ok);
+
+      if (isRight) {
+        correctCount++;
+        streak++;
+        playSFX('ok');
+      } else {
+        streak = 0;
+        wrongList.push(q);
+        playSFX('no');
+      }
+
+      document.getElementById('stat-correct').textContent = correctCount;
+      document.getElementById('stat-streak').textContent = streak;
+
+      currentOptions.forEach((opt, i) => {
+        const card = document.getElementById(`opt-${i}`);
+        const letEl = document.getElementById(`opt-letter-${i}`);
+        const markEl = document.getElementById(`opt-mark-${i}`);
+        card.classList.remove('cursor-pointer', 'hover:border-sky-400', 'hover:bg-sky-50/50');
+        card.classList.add('cursor-default');
+
+        if (opt.ok) {
+          card.className = 'is-correct anim-pop p-4 rounded-2xl bg-[#dcfce7] border-2 border-[#16a34a] cursor-default flex items-center justify-between gap-3 select-none';
+          letEl.className = 'w-9 h-9 rounded-full bg-[#16a34a] text-white flex items-center justify-center text-sm font-bold font-display shrink-0';
+          markEl.textContent = '✓';
+          markEl.className = 'text-lg font-extrabold text-[#16a34a]';
+        } else if (i === idx && !isRight) {
+          card.className = 'is-wrong anim-shake p-4 rounded-2xl bg-[#ffe4e6] border-2 border-[#e11d48] cursor-default flex items-center justify-between gap-3 select-none';
+          letEl.className = 'w-9 h-9 rounded-full bg-[#e11d48] text-white flex items-center justify-center text-sm font-bold font-display shrink-0';
+          markEl.textContent = '✕';
+          markEl.className = 'text-lg font-extrabold text-[#e11d48]';
+        } else {
+          card.className = 'p-4 rounded-2xl bg-slate-50 border-2 border-slate-200 opacity-70 cursor-default flex items-center justify-between gap-3 select-none';
+        }
+      });
+      refreshOptionSpeakers();
+
+      const expBox = document.getElementById('explanation-box');
+      const expStatus = document.getElementById('exp-status');
+      expBox.classList.remove('hidden', 'bg-[#dcfce7]/60', 'border-emerald-300', 'bg-[#ffe4e6]/60', 'border-rose-300');
+
+      const correctOpt = currentOptions.find(o => o.ok);
+      const correctLetter = LETTERS[currentOptions.indexOf(correctOpt)];
+
+      if (isRight) {
+        expBox.classList.add('bg-[#dcfce7]/60', 'border-emerald-300');
+        expStatus.textContent = '🎉 Chính xác rồi!';
+        expStatus.className = 'text-base sm:text-lg font-bold text-[#15803d]';
+      } else {
+        expBox.classList.add('bg-[#ffe4e6]/60', 'border-rose-300');
+        expStatus.textContent = `💌 Chưa đúng! Đáp án là ${correctLetter}. ${stripHtml(correctOpt.h)}`;
+        expStatus.className = 'text-base sm:text-lg font-bold text-[#be123c]';
+      }
+
+      document.getElementById('exp-text').textContent = q.exp;
+      document.getElementById('exp-breakdown').innerHTML = currentOptions.map((opt, i) => {
+        const plain = stripHtml(opt.h).replace(/'/g, "\\'");
+        return `
+          <div class="px-3 py-2.5 rounded-xl bg-white border ${opt.ok ? 'border-emerald-300' : 'border-sky-100'} flex items-center justify-between gap-2 text-xs sm:text-sm">
+            <div class="min-w-0">
+              <strong class="${opt.ok ? 'text-emerald-700' : 'text-[#5a789a]'}">${LETTERS[i]}.</strong>
+              <span class="target-word font-bold text-[#1e3a5f]">${opt.h}</span>
+              <span class="text-[#5a789a]">${opt.ipa}</span>
+              <div class="mt-0.5 flex items-center gap-1.5 flex-wrap">
+                <span class="px-2 py-0.5 rounded-full text-[11px] font-bold ${opt.ok ? 'bg-emerald-100 text-emerald-800' : 'bg-sky-100 text-sky-800'}">${opt.s}</span>
+                <span class="text-[#5a789a] text-xs">${opt.vi}</span>
+              </div>
+            </div>
+            <button type="button" onclick="speakWord('${plain}')" class="w-8 h-8 rounded-full bg-sky-50 hover:bg-sky-100 border border-sky-200 text-blue-600 inline-flex items-center justify-center text-xs shrink-0" title="Nghe ${plain}">
+              🔊
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('btn-next').textContent =
+        currentIndex === quizList.length - 1 ? 'Xem kết quả 🏆' : 'Câu tiếp theo →';
+    }
+
+    function nextQuestion() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      if (currentIndex < quizList.length - 1) {
+        currentIndex++;
+        renderQuestion();
+      } else {
+        showResults();
+      }
+    }
+
+    function showResults() {
+      document.getElementById('quiz-card').classList.add('hidden');
+      document.getElementById('result-card').classList.remove('hidden');
+
+      const total = quizList.length;
+      const pct = Math.round((correctCount / total) * 100);
+      document.getElementById('res-ratio').textContent = `${correctCount} / ${total}`;
+      document.getElementById('res-pct').textContent = `${pct}%`;
+
+      const ring = document.getElementById('score-ring');
+      ring.style.strokeDashoffset = 314.16;
+      ring.style.stroke = pct >= 70 ? '#16a34a' : (pct >= 50 ? '#f59e0b' : '#e11d48');
+      requestAnimationFrame(() => {
+        ring.style.strokeDashoffset = 314.16 * (1 - pct / 100);
+      });
+
+      const heading = document.getElementById('res-heading');
+      const msg = document.getElementById('res-message');
+      if (pct >= 90) {
+        heading.textContent = 'Xuất sắc quá đi! 🌟';
+        msg.textContent = 'Bạn nắm cực kỳ vững phần phát âm Unit 1 – Unit 6 luôn đó!';
+        playSFX('win');
+        launchConfetti();
+      } else if (pct >= 70) {
+        heading.textContent = 'Làm tốt lắm! 🎉';
+        msg.textContent = 'Chỉ cần ôn nhẹ thêm vài câu nữa là tự tin đạt điểm tối đa nhé!';
+        playSFX('win');
+        launchConfetti();
+      } else if (pct >= 50) {
+        heading.textContent = 'Khá ổn rồi đó! 🌷';
+        msg.textContent = 'Xem lại các câu sai và ghé mục TIPS để nhớ mẹo phát âm nha.';
+      } else {
+        heading.textContent = 'Cố lên nhé! 💪';
+        msg.textContent = 'Đừng ngại sai! Bấm ôn lại các câu vừa rồi để nhớ lâu hơn nha.';
+      }
+
+      const retryBtn = document.getElementById('btn-retry-wrong');
+      if (wrongList.length > 0) {
+        retryBtn.textContent = `🔁 Ôn lại ${wrongList.length} câu sai ngay`;
+        retryBtn.classList.remove('hidden');
+      } else {
+        retryBtn.classList.add('hidden');
+      }
+    }
+
+    function retryWrongQuestions() {
+      if (wrongList.length > 0) startQuiz([...wrongList]);
+    }
+
+    function practiceEdS() {
+      switchTab('quiz');
+      selectFilter('eds');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderTipChips() {
+      document.querySelectorAll('[data-chips]').forEach(container => {
+        const words = container.dataset.chips.split(',');
+        container.innerHTML = words.map(w => `
+          <button type="button" onclick="speakWord('${w}')" class="cute-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white hover:bg-sky-50 border border-[#d6e9ff] text-xs sm:text-sm font-bold text-[#1e3a5f] shadow-sm">
+            <span>🔊</span><span>${w}</span>
+          </button>
+        `).join('');
+      });
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (currentTab !== 'quiz') return;
+      if (document.getElementById('quiz-card').classList.contains('hidden')) return;
+
+      const k = e.key.toLowerCase();
+      if (!answered) {
+        if (k === '1' || k === 'a') selectOption(0);
+        else if (k === '2' || k === 'b') selectOption(1);
+        else if (k === '3' || k === 'c') selectOption(2);
+        else if (k === '4' || k === 'd') selectOption(3);
+      } else if (e.key === 'Enter' || e.code === 'Space') {
+        e.preventDefault();
+        nextQuestion();
+      }
+    });
+
+    window.onload = function () {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.getVoices();
+      }
+      renderTipChips();
+      renderFilterPills();
+      updateLengthPills();
+      switchTab('quiz');
+      startQuiz();
+    };
+  </script>
+</body>
+</html>
